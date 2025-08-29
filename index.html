@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuizQuest</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="flex items-center justify-center min-h-screen">
+
+  <div class="flex flex-col items-center justify-center">
+    <div class="quiz-container">
+      <!-- User Details Form -->
+      <form id="user-details-form" class="space-y-4">
+        <h2 class="text-2xl font-semibold text-center mb-6">Hello👋, Enter Your Details</h2>
+        <div class="flex flex-col">
+          <label for="name">Name:</label>
+          <input type="text" id="name" class="p-2 border rounded-lg" required />
+        </div>
+        <div class="flex flex-col">
+          <label for="email">Email:</label>
+          <input type="email" id="email" class="p-2 border rounded-lg" required />
+        </div>
+        <div class="flex flex-col">
+          <label for="companyName">College Name:</label>
+          <input type="text" id="companyName" class="p-2 border rounded-lg" required />
+        </div>
+        <button type="submit" class="start-button w-full bg-blue-500 text-white hover:bg-blue-600 mt-4">Start Quiz</button>
+      </form>
+
+      <!-- Quiz Content -->
+      <div id="quiz-content" class="hidden">
+        <h2 id="question" class="question-text"></h2>
+        <ul class="answer-list">
+          <li class="answer-item">
+            <input type="radio" name="answer" id="ans1" class="answer" required />
+            <label for="ans1" id="option1" class="answer-label">Answer option</label>
+          </li>
+          <li class="answer-item">
+            <input type="radio" name="answer" id="ans2" class="answer" required />
+            <label for="ans2" id="option2" class="answer-label">Answer option</label>
+          </li>
+          <li class="answer-item">
+            <input type="radio" name="answer" id="ans3" class="answer" required />
+            <label for="ans3" id="option3" class="answer-label">Answer option</label>
+          </li>
+          <li class="answer-item">
+            <input type="radio" name="answer" id="ans4" class="answer" required />
+            <label for="ans4" id="option4" class="answer-label">Answer option</label>
+          </li>
+        </ul>
+        <button id="next-button" class="next-button w-full bg-blue-500 text-white hover:bg-blue-600 mt-6">Next</button>
+      </div>
+      
+      <!-- Score Display -->
+      <div id="score-container" class="hidden text-center">
+        <h3 id="score-text" class="text-2xl font-semibold mb-4 text-gray-800"></h3>
+        <button id="play-again-button" class="play-again-button bg-green-500 text-white hover:bg-green-600">Play Again</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

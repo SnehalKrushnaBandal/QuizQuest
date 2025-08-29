@@ -1,0 +1,104 @@
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f3f4f6;
+}
+
+/* Quiz Container */
+.quiz-container {
+  width: 100%;
+  max-width: 480px;
+  padding: 2.5rem;
+  background-color: #ffffff;
+  border-radius: 1.5rem;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 
+              0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  transition: transform 0.3s ease;
+}
+.quiz-container:hover {
+  transform: translateY(-5px);
+}
+
+/* Question */
+.question-text {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 2rem;
+}
+
+/* Answer Options */
+.answer-list {
+  list-style: none;
+  padding: 0;
+}
+.answer-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+  cursor: pointer;
+  padding: 0.75rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.75rem;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+.answer-item:hover {
+  background-color: #f9fafb;
+  transform: translateX(5px);
+}
+.answer-item input[type="radio"] {
+  margin-right: 0.75rem;
+}
+.answer-label {
+  font-size: 1rem;
+  font-weight: 400;
+  color: #374151;
+}
+
+/* Buttons */
+.next-button, .start-button, .play-again-button, .message-box button {
+  padding: 0.75rem 2.5rem;
+  border-radius: 9999px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+.next-button:hover, .start-button:hover, .play-again-button:hover, .message-box button:hover {
+  transform: translateY(-2px);
+}
+
+/* Custom Message Box */
+.message-box {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 
+              0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  z-index: 1000;
+  text-align: center;
+}
+.message-box-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+}
+
+/* User Details Form */
+.user-details-inputs input {
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  border: 1px solid #d1d5db;
+}
+.user-details-inputs label {
+  margin-top: 1rem;
+  margin-bottom: 0.25rem;
+  font-weight: 600;
+}
